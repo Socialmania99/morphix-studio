@@ -1,0 +1,3 @@
+# Privacy and security notes — development v0.1.0
+
+The earlier foundation-only policy is superseded by the current draft at `../../docs/privacy.html`. This build locally stores hostname-based profiles, global preferences, UI settings, auto-inject opt-outs and filtering settings; session storage tracks injected styles. It uses DOM/style inspection and local page diagnostics, plus browser-managed declarative network filtering. It has no WebMorph backend, account, remote telemetry or external API dependency. Optional host access supports automatic styling and cosmetic hiding. User-initiated backups can contain hostnames and filters. Chrome-managed permissions can be revoked separately. Native extension verification and policy review remain release gates.
