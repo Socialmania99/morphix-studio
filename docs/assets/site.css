@@ -2,3 +2,15 @@
 /* Keep intrinsic-width code samples and table content inside document columns. */
 .prose,.toc{min-width:0}.prose{overflow-wrap:anywhere}.prose pre{max-width:100%;overflow-wrap:normal}.table-scroll{max-width:100%}.control label.color-control{display:flex;margin-bottom:0}.control #gradient-warning{margin:7px 0 0}.screenshot{margin:0}.hero-art .brand{gap:5px}.hero-art .brand .accent{margin-left:-4px}@media(max-width:780px){.doclayout{grid-template-columns:minmax(0,1fr)}}
 .float-popup .brand{display:flex}.float-popup>small{display:block;margin:3px 0 2px}
+
+/* Keep screenshots at their intrinsic aspect ratio, independent of HTML dimensions. */
+.screenshot{margin:0;min-width:0;max-width:100%;box-sizing:border-box}
+.screenshot img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;box-sizing:border-box}
+.screenshot .image-full{display:block;min-width:0}
+.prose .screenshot img[src$="popup-preview.png"]{max-width:360px;margin-inline:auto}
+.dashboard-showcase{grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}
+.dashboard-showcase>div{max-width:760px}
+.dashboard-showcase .screenshot{width:100%;max-width:1200px;margin-inline:auto}
+.release-links{font-size:14px;line-height:1.6;margin-top:12px}
+.release-links a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.dashboard-showcase{gap:20px}.screenshot{padding:8px;border-radius:14px}.screenshot img{border-radius:8px}}
