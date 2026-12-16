@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Morphix Studio</title>
+<meta name="description" content="How Morphix Studio handles data: everything stays on your device. No accounts, analytics or servers.">
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/morphix-studio/privacy.html">
+<meta name="theme-color" content="#2f3052">
+<meta property="og:type" content="website"><meta property="og:title" content="Privacy Policy — Morphix Studio"><meta property="og:description" content="How Morphix Studio handles data: everything stays on your device. No accounts, analytics or servers."><meta property="og:image" content="https://YOUR-USERNAME.github.io/morphix-studio/assets/img/og.png"><meta property="og:url" content="https://YOUR-USERNAME.github.io/morphix-studio/privacy.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/icon32.png"><link rel="apple-touch-icon" href="assets/img/icon128.png">
+<script>try{var t=localStorage.getItem('mx-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/img/icon48.png" width="32" height="32" alt=""><span>Morphix Studio</span></a>
+  <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav" aria-label="Main"><a href="features.html">Features</a><a href="guide.html">Guide</a><a href="docs/index.html">Docs</a><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a><a class="gh" data-repo href="https://github.com/YOUR-USERNAME/morphix-studio"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 000 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.200.7-3.900-1.400-3.900-1.400-.5-1.300-1.300-1.700-1.300-1.700-1-.7.1-.7.1-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.700 1.300 3.400 1 .1-.8.4-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 015.800 0C17.700 5 18.700 5.300 18.700 5.300c.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0023.500 12 11.500 11.500 0 0012 .5z"/></svg><span>GitHub</span></a></nav>
+  <button class="theme" aria-label="Switch light / dark theme" title="Switch light / dark theme"></button>
+</div></header>
+<main id="main"><div class="docgrid"><nav class="side" aria-label="Documentation"><b>Documentation</b><a href="docs/index.html">Overview</a><a href="docs/architecture.html">Architecture</a><a href="docs/permissions.html">Permissions</a><a href="docs/file-formats.html">File formats</a><a href="docs/testing.html">Testing</a><a href="docs/releasing.html">Releasing</a><a href="contributing.html">Contributing</a><a href="security.html">Security</a><a href="privacy.html" aria-current="page">Privacy</a></nav><article class="prose"><h1 id="privacy-policy-morphix-studio">Privacy Policy — Morphix Studio</h1>
+<p><strong>Effective date:</strong> 11 December 2026 · <strong>Applies to:</strong> version 0.1.0</p>
+<p>Morphix Studio ("Morphix", "the extension") is a browser extension for editing, annotating, inspecting and capturing web pages. It is built to work <strong>entirely on your device</strong>.</p>
+<h2 id="summary">Summary</h2>
+<ul><li>We do <strong>not</strong> collect, transmit, sell or share personal data. The extension has no server, no account system, no analytics, no advertising and no remote code.</li><li>Everything Morphix remembers is stored locally in your browser (<code>chrome.storage</code>) and can be erased at any time.</li><li>Morphix only acts on a page when you open it there. Permanent access to a site is optional and per-site.</li></ul>
+<h2 id="what-the-extension-can-see">What the extension can see</h2>
+<p>When you start Morphix on a page it can read and change that page's DOM, styles and text in your tab, so that its tools work. Some tools show data that already lives in your browser — for example the <strong>Storage inspector</strong> lists the page's <code>localStorage</code>, <code>sessionStorage</code> and non-HttpOnly cookies; the <strong>Performance &amp; audit</strong> tool reads timing entries; the <strong>Asset collector</strong> lists the images and fonts a page uses. This information stays in the page you are viewing and in the tool window. It is not saved or sent anywhere unless you copy it yourself.</p>
+<h2 id="what-is-stored-on-your-device">What is stored on your device</h2>
+<div class="tablewrap"><table><thead><tr><th>Data</th><th>Why</th><th>Where</th></tr></thead><tbody><tr><td>Preferences (theme, layout, panel side, tool settings, tool order)</td><td>Remember your setup</td><td><code>chrome.storage.local</code></td></tr><tr><td>Style kits, auto-replay rules, saved sessions, snippets</td><td>Features you create</td><td><code>chrome.storage.local</code></td></tr><tr><td>Autosave of your edits for a page</td><td>Offer to restore them on your next visit. Stored under the page's address (origin, path and query).</td><td><code>chrome.storage.local</code></td></tr><tr><td>Quick notes (per site), audit score summaries (per hostname), Collections (colours, fonts with the hostname they came from)</td><td>Features you use</td><td><code>chrome.storage.local</code></td></tr><tr><td>Website customization profiles and ad-blocker settings</td><td>Popup controls</td><td><code>chrome.storage.local</code></td></tr><tr><td>Temporary theme CSS for open tabs</td><td>Undo a theme when you change it</td><td><code>chrome.storage.session</code> (cleared when the browser closes)</td></tr></tbody></table></div>
+<p>Page addresses may contain personal information in their query string. Autosave keys include the query string; they are stored only on your device and you can discard or erase them (Dashboard → Settings → Erase local data).</p>
+<h2 id="network-activity">Network activity</h2>
+<p>Morphix itself sends <strong>nothing</strong> to any server. Requests that happen are ones you trigger:</p>
+<ul><li><strong>Responsive Preview</strong> loads the website you choose in frames, so that site receives the same requests as any visit. After you grant that site's permission, Morphix removes its frame-blocking headers for frames opened from the simulator tab; this rule is session-only.</li><li><strong>Image studio → image link</strong> loads the <code>https://</code> image address you paste.</li><li><strong>Asset collector</strong> may display thumbnails of images already used by the page.</li><li><strong>Ad &amp; tracker protection</strong> uses rule sets packaged inside the extension; no lists are downloaded.</li></ul>
+<h2 id="screenshots-and-files">Screenshots and files</h2>
+<p>Screenshots are produced by the browser on your request (<code>captureVisibleTab</code>) and saved as a file download. Morphix does not keep a copy. <code>.morphix</code> session files, backups and snippet files are written only when you export them.</p>
+<h2 id="permissions">Permissions</h2>
+<p><code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>sidePanel</code>, <code>declarativeNetRequest</code>, <code>userScripts</code>, and optional access to websites you choose. Each is explained in <a href="docs/permissions.html">docs/PERMISSIONS.md</a>. <code>userScripts</code> is used only to run JavaScript snippets that you wrote or imported, after you confirm.</p>
+<h2 id="third-parties">Third parties</h2>
+<p>Morphix bundles open filter lists (see <code>extension/third-party/</code>) under their own licences. No data is shared with their authors.</p>
+<h2 id="your-choices">Your choices</h2>
+<p>Remove any item in the dashboard, use <strong>Erase local data</strong>, or uninstall the extension — all data stored by Morphix is then deleted by the browser.</p>
+<h2 id="children">Children</h2>
+<p>Morphix is a general-purpose tool and does not knowingly collect information from anyone.</p>
+<h2 id="changes">Changes</h2>
+<p>Updates to this policy are published with the release that changes behaviour and recorded in the <a href="changelog.html">changelog</a>. If you distribute a modified build, update this policy to match it.</p>
+<h2 id="contact">Contact</h2>
+<p>Open an issue on the project's GitHub repository.</p></article><nav class="toc" aria-label="On this page"><b>On this page</b><a href="#summary" class="l2">Summary</a><a href="#what-the-extension-can-see" class="l2">What the extension can see</a><a href="#what-is-stored-on-your-device" class="l2">What is stored on your device</a><a href="#network-activity" class="l2">Network activity</a><a href="#screenshots-and-files" class="l2">Screenshots and files</a><a href="#permissions" class="l2">Permissions</a><a href="#third-parties" class="l2">Third parties</a><a href="#your-choices" class="l2">Your choices</a><a href="#children" class="l2">Children</a><a href="#changes" class="l2">Changes</a><a href="#contact" class="l2">Contact</a></nav></div></main>
+<footer class="foot"><div class="wrap cols">
+  <div><a class="brand" href="index.html"><img src="assets/img/icon48.png" width="28" height="28" alt=""><span>Morphix Studio</span></a><p>Edit, annotate, inspect and capture any web page — privately, on your device.</p></div>
+  <div><b>Product</b><a href="features.html">Features</a><a href="guide.html">Guide</a><a href="changelog.html">Changelog</a><a data-repo data-path="/releases" href="https://github.com/YOUR-USERNAME/morphix-studio/releases">Download</a></div>
+  <div><b>Resources</b><a href="docs/index.html">Documentation</a><a href="support.html">Support &amp; FAQ</a><a href="contributing.html">Contributing</a><a data-repo href="https://github.com/YOUR-USERNAME/morphix-studio">Source code</a></div>
+  <div><b>Legal</b><a href="privacy.html">Privacy Policy</a><a href="security.html">Security</a><a href="licenses.html">Licenses</a></div>
+</div><div class="wrap legal"><span>© 2026 Morphix Studio contributors · MIT licensed · v0.1.0</span><span>Not affiliated with or endorsed by Google. Chrome is a trademark of Google LLC.</span></div></footer>
+<script src="assets/js/site.js" defer></script>
+</body></html>

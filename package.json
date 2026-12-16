@@ -1,0 +1,17 @@
+{
+  "name": "morphix-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Morphix Studio — privacy-first Chrome extension to edit, annotate, inspect and capture any web page.",
+  "type": "commonjs",
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "test": "node --test tests/engine.test.cjs",
+    "build:site": "python3 tools/build_site.py",
+    "package": "cd extension && zip -qr ../dist/Morphix-Studio-v0.1.0.zip . -x '*.DS_Store'",
+    "verify": "npm run check && npm test"
+  },
+  "devDependencies": { "jsdom": "^24.1.3" },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}

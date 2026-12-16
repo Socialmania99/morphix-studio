@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security — Morphix Studio</title>
+<meta name="description" content="Security model and how to report a vulnerability privately.">
+<link rel="canonical" href="https://YOUR-USERNAME.github.io/morphix-studio/security.html">
+<meta name="theme-color" content="#2f3052">
+<meta property="og:type" content="website"><meta property="og:title" content="Security — Morphix Studio"><meta property="og:description" content="Security model and how to report a vulnerability privately."><meta property="og:image" content="https://YOUR-USERNAME.github.io/morphix-studio/assets/img/og.png"><meta property="og:url" content="https://YOUR-USERNAME.github.io/morphix-studio/security.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/icon32.png"><link rel="apple-touch-icon" href="assets/img/icon128.png">
+<script>try{var t=localStorage.getItem('mx-theme')||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark');document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/img/icon48.png" width="32" height="32" alt=""><span>Morphix Studio</span></a>
+  <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav id="nav" aria-label="Main"><a href="features.html">Features</a><a href="guide.html">Guide</a><a href="docs/index.html">Docs</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a class="gh" data-repo href="https://github.com/YOUR-USERNAME/morphix-studio"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 000 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.200.7-3.900-1.400-3.900-1.400-.5-1.300-1.300-1.700-1.300-1.700-1-.7.1-.7.1-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.700 1.300 3.400 1 .1-.8.4-1.300.7-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 015.800 0C17.700 5 18.700 5.300 18.700 5.300c.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0023.500 12 11.500 11.500 0 0012 .5z"/></svg><span>GitHub</span></a></nav>
+  <button class="theme" aria-label="Switch light / dark theme" title="Switch light / dark theme"></button>
+</div></header>
+<main id="main"><div class="docgrid"><nav class="side" aria-label="Documentation"><b>Documentation</b><a href="docs/index.html">Overview</a><a href="docs/architecture.html">Architecture</a><a href="docs/permissions.html">Permissions</a><a href="docs/file-formats.html">File formats</a><a href="docs/testing.html">Testing</a><a href="docs/releasing.html">Releasing</a><a href="contributing.html">Contributing</a><a href="security.html" aria-current="page">Security</a><a href="privacy.html">Privacy</a></nav><article class="prose"><h1 id="security-policy">Security Policy</h1>
+<h2 id="supported-versions">Supported versions</h2>
+<div class="tablewrap"><table><thead><tr><th>Version</th><th>Supported</th></tr></thead><tbody><tr><td>0.1.x</td><td>✅</td></tr></tbody></table></div>
+<h2 id="reporting-a-vulnerability">Reporting a vulnerability</h2>
+<p>Please <strong>do not</strong> open a public issue. Use GitHub's private vulnerability reporting: <em>Security → Report a vulnerability</em> on this repository. Include the Chrome version, steps to reproduce and, if possible, a minimal page. We aim to acknowledge reports within a few days and to ship a fix as soon as practical; this is a volunteer project, so there is no guaranteed response time.</p>
+<h2 id="security-model-in-brief">Security model in brief</h2>
+<ul><li>Manifest V3; extension pages run under <code>script-src 'self'; object-src 'none'; base-uri 'none'</code>. No <code>eval</code> or <code>new Function</code> in the extension (checked by <code>npm run check</code>).</li><li>The on-page UI lives in closed shadow roots; page-derived text is inserted with <code>textContent</code>, never as HTML. Rich text from imports goes through an allow-list sanitiser.</li><li>Session imports are validated: object types, colours, image URLs (<code>data:image/*</code> or <code>https:</code>), CSS property names and values, and selector syntax are all allow-listed.</li><li>Messages are accepted only from this extension; privileged actions require an extension page (not a content script).</li><li>Access is by <code>activeTab</code>; permanent site access is optional, per site, and revocable.</li><li>The Responsive Preview removes frame-blocking headers only for the site you approved and only for frames opened from the extension's own tab (session rule).</li><li>JavaScript snippets run only on request, after a confirm step, via Chrome's <code>userScripts</code> API or DevTools.</li><li>Incognito is disabled.</li></ul>
+<p>See <a href="docs/architecture.html">docs/ARCHITECTURE.md</a> and <a href="docs/permissions.html">docs/PERMISSIONS.md</a>.</p></article><nav class="toc" aria-label="On this page"><b>On this page</b><a href="#supported-versions" class="l2">Supported versions</a><a href="#reporting-a-vulnerability" class="l2">Reporting a vulnerability</a><a href="#security-model-in-brief" class="l2">Security model in brief</a></nav></div></main>
+<footer class="foot"><div class="wrap cols">
+  <div><a class="brand" href="index.html"><img src="assets/img/icon48.png" width="28" height="28" alt=""><span>Morphix Studio</span></a><p>Edit, annotate, inspect and capture any web page — privately, on your device.</p></div>
+  <div><b>Product</b><a href="features.html">Features</a><a href="guide.html">Guide</a><a href="changelog.html">Changelog</a><a data-repo data-path="/releases" href="https://github.com/YOUR-USERNAME/morphix-studio/releases">Download</a></div>
+  <div><b>Resources</b><a href="docs/index.html">Documentation</a><a href="support.html">Support &amp; FAQ</a><a href="contributing.html">Contributing</a><a data-repo href="https://github.com/YOUR-USERNAME/morphix-studio">Source code</a></div>
+  <div><b>Legal</b><a href="privacy.html">Privacy Policy</a><a href="security.html">Security</a><a href="licenses.html">Licenses</a></div>
+</div><div class="wrap legal"><span>© 2026 Morphix Studio contributors · MIT licensed · v0.1.0</span><span>Not affiliated with or endorsed by Google. Chrome is a trademark of Google LLC.</span></div></footer>
+<script src="assets/js/site.js" defer></script>
+</body></html>
