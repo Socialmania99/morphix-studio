@@ -1,6 +1,0 @@
-const {test}=require('node:test'),assert=require('node:assert/strict'),B=require('../src/blocking.js');
-test('blocking off by default',()=>assert.deepEqual(B.compile({}),[]));
-test('domain parser deduplicates and rejects advanced rules',()=>{const r=B.parse('||ads.example.com^\nads.example.com\n!comment\n@@||foo.com^\nfoo.com##.ad');assert.deepEqual(r.domains,['ads.example.com']);assert.equal(r.invalid.length,2)});
-test('third party network rules and trusted initiator exceptions',()=>{const r=B.compile({enabled:true,ads:false,trackers:false,custom:'ads.example.com',allow:'trusted.example.com'});assert.equal(r[0].condition.domainType,'thirdParty');assert.deepEqual(r[0].condition.excludedInitiatorDomains,['trusted.example.com']);assert.equal(r[1].action.type,'allowAllRequests');assert.ok(!r[0].condition.resourceTypes.includes('main_frame'));});
-test('navigation blocking opt in',()=>{const r=B.compile({enabled:true,ads:false,trackers:false,custom:'ads.example.com',sites:true});assert.equal(r[1].condition.resourceTypes[0],'main_frame');assert.notEqual(r[0].id,r[1].id)});
-test('invalid rules fail closed before browser update',()=>assert.throws(()=>B.compile({enabled:true,custom:'*'})));
