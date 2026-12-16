@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morphix Studio</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header>
+  <img src="../icons/icon48.png" alt="Morphix logo" width="32" height="32">
+  <div class="brand"><h1>Morphix Studio</h1><small>Your web. Your experience.</small></div>
+  <button class="ib" id="goSaves" title="Saves" aria-label="Saves"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></button>
+  <button class="ib" id="theme" title="Switch interface theme" aria-label="Switch interface theme"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 000 18z" fill="currentColor"/></svg></button>
+</header>
+<div class="tabs" role="tablist">
+  <button role="tab" id="t-page" aria-selected="true">Page</button>
+  <button role="tab" id="t-history" aria-selected="false">History</button>
+  <button role="tab" id="t-saves" aria-selected="false">Saves</button>
+</div>
+<main>
+  <section id="p-page">
+    <button class="primary" id="start">Start editing</button>
+    <div class="site"><small>Current website</small><b id="host">—</b><span id="siteStatus">Checking…</span></div>
+    <div class="ctl">
+      <label class="row"><span><strong>Website customization</strong><small>Apply your saved appearance</small></span><input id="enabled" type="checkbox" role="switch" disabled></label>
+      <label class="row"><span><strong>Website theme</strong><small>Quick appearance change</small></span>
+        <select id="siteTheme" disabled><option value="original">Original</option><option value="light">Light</option><option value="dark">Dark</option><option value="system">System</option></select></label>
+      <label class="row"><span><strong>Ad blocker</strong><small id="blockInfo">All websites</small></span><input id="block" type="checkbox" role="switch" disabled></label>
+    </div>
+    <div class="two">
+      <button class="sec" id="side">Open side panel</button>
+      <button class="sec" id="dash">Open dashboard</button>
+    </div>
+    <p id="msg" role="status" aria-live="polite"></p>
+  </section>
+  <section id="p-history" hidden><ol id="hist" class="list"></ol></section>
+  <section id="p-saves" hidden>
+    <div class="two"><button class="sec" id="saveS">Save session</button><button class="sec" id="loadS">Load session</button></div>
+    <h2>My kits</h2><ul id="kits" class="list"></ul>
+    <h2>Automatic rules</h2><ul id="rules" class="list"></ul>
+  </section>
+</main>
+<footer><span>v0.1.0 · Local settings</span><button id="quick">Quick start</button><button id="restore" disabled title="Reapply your saved appearance and rules on future visits">Site restore</button><button id="reload" disabled>Reload</button></footer>
+<script src="popup.js"></script></body></html>

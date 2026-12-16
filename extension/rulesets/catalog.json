@@ -1,0 +1,434 @@
+[
+  {
+    "id": "morphix-core",
+    "name": "Morphix Core advertising & tracking protection",
+    "group": "default",
+    "count": 4712,
+    "recommended": true,
+    "path": "rulesets/morphix-core.json"
+  },
+  {
+    "id": "easylist",
+    "name": "Morphix General advertising protection",
+    "group": "default",
+    "count": 3754,
+    "recommended": true,
+    "path": "rulesets/easylist.json"
+  },
+  {
+    "id": "easyprivacy",
+    "name": "Morphix Tracking & privacy protection",
+    "group": "default",
+    "count": 9278,
+    "recommended": true,
+    "path": "rulesets/easyprivacy.json"
+  },
+  {
+    "id": "pgl",
+    "name": "Morphix Advertising and tracker domains",
+    "group": "default",
+    "count": 1,
+    "recommended": true,
+    "path": "rulesets/pgl.json"
+  },
+  {
+    "id": "morphix-safe-sites",
+    "name": "Morphix Unsafe website protection",
+    "group": "malware",
+    "count": 431,
+    "recommended": true,
+    "path": "rulesets/morphix-safe-sites.json"
+  },
+  {
+    "id": "urlhaus-full",
+    "name": "Morphix Malicious URL protection",
+    "group": "malware",
+    "count": 1,
+    "recommended": true,
+    "path": "rulesets/urlhaus-full.json"
+  },
+  {
+    "id": "adguard-mobile",
+    "name": "Morphix Mobile advertising protection",
+    "group": "ads",
+    "count": 545,
+    "recommended": false,
+    "path": "rulesets/adguard-mobile.json"
+  },
+  {
+    "id": "block-lan",
+    "name": "Morphix Local network intrusion protection",
+    "group": "privacy",
+    "count": 12,
+    "recommended": false,
+    "path": "rulesets/block-lan.json"
+  },
+  {
+    "id": "adguard-spyware-url",
+    "name": "Morphix URL tracking protection",
+    "group": "privacy",
+    "count": 63,
+    "recommended": false,
+    "path": "rulesets/adguard-spyware-url.json"
+  },
+  {
+    "id": "annoyances-ai",
+    "name": "Morphix AI widgets",
+    "group": "annoyances",
+    "count": 12,
+    "recommended": false,
+    "path": "rulesets/annoyances-ai.json"
+  },
+  {
+    "id": "annoyances-cookies",
+    "name": "Morphix Cookie notices",
+    "group": "annoyances",
+    "count": 1843,
+    "recommended": false,
+    "path": "rulesets/annoyances-cookies.json"
+  },
+  {
+    "id": "annoyances-overlays",
+    "name": "Morphix Overlay notices",
+    "group": "annoyances",
+    "count": 307,
+    "recommended": false,
+    "path": "rulesets/annoyances-overlays.json"
+  },
+  {
+    "id": "annoyances-social",
+    "name": "Morphix Social widgets",
+    "group": "annoyances",
+    "count": 597,
+    "recommended": false,
+    "path": "rulesets/annoyances-social.json"
+  },
+  {
+    "id": "annoyances-widgets",
+    "name": "Morphix Chat widgets",
+    "group": "annoyances",
+    "count": 73,
+    "recommended": false,
+    "path": "rulesets/annoyances-widgets.json"
+  },
+  {
+    "id": "annoyances-others",
+    "name": "Morphix Other annoyances",
+    "group": "annoyances",
+    "count": 437,
+    "recommended": false,
+    "path": "rulesets/annoyances-others.json"
+  },
+  {
+    "id": "annoyances-notifications",
+    "name": "Morphix Notification prompts",
+    "group": "annoyances",
+    "count": 291,
+    "recommended": false,
+    "path": "rulesets/annoyances-notifications.json"
+  },
+  {
+    "id": "alb-0",
+    "name": "🇦🇱al 🇽🇰xk: Albanian filters",
+    "group": "regions",
+    "count": 29,
+    "recommended": false,
+    "path": "rulesets/alb-0.json"
+  },
+  {
+    "id": "ara-0",
+    "name": "🇪🇬eg 🇸🇦sa 🇲🇦ma 🇩🇿dz: Arabic filters",
+    "group": "regions",
+    "count": 892,
+    "recommended": false,
+    "path": "rulesets/ara-0.json"
+  },
+  {
+    "id": "bgr-0",
+    "name": "🇧🇬bg: Bulgarian filters",
+    "group": "regions",
+    "count": 698,
+    "recommended": false,
+    "path": "rulesets/bgr-0.json"
+  },
+  {
+    "id": "chn-0",
+    "name": "🇨🇳cn 🇹🇼tw: Chinese filters",
+    "group": "regions",
+    "count": 5843,
+    "recommended": false,
+    "path": "rulesets/chn-0.json"
+  },
+  {
+    "id": "cze-0",
+    "name": "🇨🇿cz 🇸🇰sk: Czech & Slovak filters",
+    "group": "regions",
+    "count": 138,
+    "recommended": false,
+    "path": "rulesets/cze-0.json"
+  },
+  {
+    "id": "deu-0",
+    "name": "🇩🇪de 🇨🇭ch 🇦🇹at: German filters",
+    "group": "regions",
+    "count": 1832,
+    "recommended": false,
+    "path": "rulesets/deu-0.json"
+  },
+  {
+    "id": "est-0",
+    "name": "🇪🇪ee: Estonian filters",
+    "group": "regions",
+    "count": 72,
+    "recommended": false,
+    "path": "rulesets/est-0.json"
+  },
+  {
+    "id": "fin-0",
+    "name": "🇫🇮fi: Finnish filters",
+    "group": "regions",
+    "count": 174,
+    "recommended": false,
+    "path": "rulesets/fin-0.json"
+  },
+  {
+    "id": "fra-0",
+    "name": "🇫🇷fr 🇧🇪be 🇨🇦ca: French filters",
+    "group": "regions",
+    "count": 4017,
+    "recommended": false,
+    "path": "rulesets/fra-0.json"
+  },
+  {
+    "id": "grc-0",
+    "name": "🇬🇷gr 🇨🇾cy: Greek filters",
+    "group": "regions",
+    "count": 449,
+    "recommended": false,
+    "path": "rulesets/grc-0.json"
+  },
+  {
+    "id": "hrv-0",
+    "name": "🇭🇷hr 🇷🇸rs: Serbian & Croatian filters",
+    "group": "regions",
+    "count": 81,
+    "recommended": false,
+    "path": "rulesets/hrv-0.json"
+  },
+  {
+    "id": "hun-0",
+    "name": "🇭🇺hu: Hungarian filters",
+    "group": "regions",
+    "count": 234,
+    "recommended": false,
+    "path": "rulesets/hun-0.json"
+  },
+  {
+    "id": "idn-0",
+    "name": "🇮🇩id 🇲🇾my: Indonesian & Malay filters",
+    "group": "regions",
+    "count": 3282,
+    "recommended": false,
+    "path": "rulesets/idn-0.json"
+  },
+  {
+    "id": "ind-0",
+    "name": "🇮🇳in 🇱🇰lk 🇳🇵np: Indian subcontinent filters",
+    "group": "regions",
+    "count": 5451,
+    "recommended": false,
+    "path": "rulesets/ind-0.json"
+  },
+  {
+    "id": "irn-0",
+    "name": "🇮🇷ir: Persian filters",
+    "group": "regions",
+    "count": 650,
+    "recommended": false,
+    "path": "rulesets/irn-0.json"
+  },
+  {
+    "id": "isl-0",
+    "name": "🇮🇸is: Icelandic filters",
+    "group": "regions",
+    "count": 11,
+    "recommended": false,
+    "path": "rulesets/isl-0.json"
+  },
+  {
+    "id": "isr-0",
+    "name": "🇮🇱il: Hebrew filters",
+    "group": "regions",
+    "count": 271,
+    "recommended": false,
+    "path": "rulesets/isr-0.json"
+  },
+  {
+    "id": "ita-0",
+    "name": "🇮🇹it: Italian filters",
+    "group": "regions",
+    "count": 1054,
+    "recommended": false,
+    "path": "rulesets/ita-0.json"
+  },
+  {
+    "id": "jpn-1",
+    "name": "🇯🇵jp: Japanese filters",
+    "group": "regions",
+    "count": 1543,
+    "recommended": false,
+    "path": "rulesets/jpn-1.json"
+  },
+  {
+    "id": "kor-1",
+    "name": "🇰🇷kr: Korean filters",
+    "group": "regions",
+    "count": 970,
+    "recommended": false,
+    "path": "rulesets/kor-1.json"
+  },
+  {
+    "id": "ltu-0",
+    "name": "🇱🇹lt: Lithuanian filters",
+    "group": "regions",
+    "count": 519,
+    "recommended": false,
+    "path": "rulesets/ltu-0.json"
+  },
+  {
+    "id": "lva-0",
+    "name": "🇱🇻lv: Latvian filters",
+    "group": "regions",
+    "count": 156,
+    "recommended": false,
+    "path": "rulesets/lva-0.json"
+  },
+  {
+    "id": "mkd-0",
+    "name": "🇲🇰mk: Macedonian filters",
+    "group": "regions",
+    "count": 162,
+    "recommended": false,
+    "path": "rulesets/mkd-0.json"
+  },
+  {
+    "id": "nld-0",
+    "name": "🇳🇱nl 🇧🇪be: Dutch filters",
+    "group": "regions",
+    "count": 491,
+    "recommended": false,
+    "path": "rulesets/nld-0.json"
+  },
+  {
+    "id": "nor-0",
+    "name": "🇳🇴no 🇩🇰dk 🇮🇸is: Nordic filters",
+    "group": "regions",
+    "count": 690,
+    "recommended": false,
+    "path": "rulesets/nor-0.json"
+  },
+  {
+    "id": "pol-0",
+    "name": "Polish advertising filters",
+    "group": "regions",
+    "count": 798,
+    "recommended": false,
+    "path": "rulesets/pol-0.json"
+  },
+  {
+    "id": "pol-3",
+    "name": "🇵🇱pl: Polish malicious site warnings filters",
+    "group": "regions",
+    "count": 1,
+    "recommended": false,
+    "path": "rulesets/pol-3.json"
+  },
+  {
+    "id": "rou-1",
+    "name": "🇷🇴ro 🇲🇩md: Romanian & Moldovan filters",
+    "group": "regions",
+    "count": 445,
+    "recommended": false,
+    "path": "rulesets/rou-1.json"
+  },
+  {
+    "id": "rus-0",
+    "name": "🇷🇺ru 🇺🇦ua 🇺🇿uz 🇰🇿kz: Russian & related regional advertising filters",
+    "group": "regions",
+    "count": 5935,
+    "recommended": false,
+    "path": "rulesets/rus-0.json"
+  },
+  {
+    "id": "rus-1",
+    "name": "🇷🇺ru 🇺🇦ua 🇺🇿uz 🇰🇿kz: Russian & related regional tracking filters",
+    "group": "regions",
+    "count": 636,
+    "recommended": false,
+    "path": "rulesets/rus-1.json"
+  },
+  {
+    "id": "spa-0",
+    "name": "🇪🇸es 🇦🇷ar 🇲🇽mx 🇨🇴co: Spanish filters",
+    "group": "regions",
+    "count": 579,
+    "recommended": false,
+    "path": "rulesets/spa-0.json"
+  },
+  {
+    "id": "spa-1",
+    "name": "🇪🇸es 🇦🇷ar 🇧🇷br 🇵🇹pt: Spanish & Portuguese filters",
+    "group": "regions",
+    "count": 911,
+    "recommended": false,
+    "path": "rulesets/spa-1.json"
+  },
+  {
+    "id": "svn-0",
+    "name": "🇸🇮si: Slovenian filters",
+    "group": "regions",
+    "count": 82,
+    "recommended": false,
+    "path": "rulesets/svn-0.json"
+  },
+  {
+    "id": "swe-1",
+    "name": "🇸🇪se: Swedish filters",
+    "group": "regions",
+    "count": 1452,
+    "recommended": false,
+    "path": "rulesets/swe-1.json"
+  },
+  {
+    "id": "tha-0",
+    "name": "🇹🇭th: Thai filters",
+    "group": "regions",
+    "count": 762,
+    "recommended": false,
+    "path": "rulesets/tha-0.json"
+  },
+  {
+    "id": "tur-0",
+    "name": "🇹🇷tr: Turkish filters",
+    "group": "regions",
+    "count": 1341,
+    "recommended": false,
+    "path": "rulesets/tur-0.json"
+  },
+  {
+    "id": "ukr-0",
+    "name": "🇺🇦ua: Ukrainian filters",
+    "group": "regions",
+    "count": 1448,
+    "recommended": false,
+    "path": "rulesets/ukr-0.json"
+  },
+  {
+    "id": "vie-1",
+    "name": "🇻🇳vn: Vietnamese filters",
+    "group": "regions",
+    "count": 297,
+    "recommended": false,
+    "path": "rulesets/vie-1.json"
+  }
+]
