@@ -1,0 +1,14 @@
+[
+["Does Morphix change the original website?","Visual edits happen in your tab. The site's published files stay untouched. Actions like submitting a form, running a script or editing browser storage can have lasting effects, just as they can during normal browsing."],
+["Can I try it without installing anything?","Yes. The playground includes a sample page, the editor, the dashboard and the setup tour. It runs on demo data. Editing real websites, granting permissions and capturing tabs require the extension."],
+["Which browsers and pages are supported?","Use desktop Chrome 122 or newer on ordinary HTTP or HTTPS pages. Browser settings, the Chrome Web Store, PDFs and incognito windows are excluded. Workbench snippets require Chrome 135 or later with Allow user scripts enabled."],
+["What happens when I stop editing?","Choose Stop editing or Close Studio inside Morphix. Save backup & exit keeps a local copy of supported changes. Leave without saving discards the current recovery draft. Cancel returns to the editor. Chrome’s own close button may only hide the panel."],
+["Can I move my work to another computer?","Use Export session to download a .morphix file. Open the same site on the other computer and choose Import session. Review exported files for URLs, images and private text before sharing them."],
+["Where does Morphix keep my work?","The extension stores preferences, notes and saved sessions in your browser. It has no Morphix account, cloud sync or analytics. Loading a linked image or opening a website in Responsive preview makes a request to that site."],
+["Why can’t I see the panel?","Open a regular website, refresh the tab after updating, then select Start editing in the popup. If prompted, connect to the current page. Morphix can also dock inside the page when Chrome’s native panel is unavailable."],
+["How do I get back from the floating toolbar?","Press the panel icon beside the dotted grip. To reveal folded tools, press the small chevron for that group. Double-click the mint resize corner to restore automatic sizing."],
+["Why did one of my edits disappear?","A site may rebuild part of the page after you edit it. Try Restore when a recovery draft is available, or import your saved session on the original page. Save your work before navigating."],
+["How do I capture a long page?","Choose Export image and Full page. Keep the tab visible while Morphix takes and joins the individual captures. Very long captures are limited to 16,000 pixels. Clean view can help with repeated fixed headers."],
+["Why are some CSS rules missing?","The browser can limit access to stylesheets served from other origins. Use the inspector’s computed values to see the final styles that Chrome applied."],
+["Can I use the extension for free?","Yes. Morphix Studio is open source under the MIT license. Bundled filter lists and website fonts have their own licenses."]
+]

@@ -1,0 +1,62 @@
+<div class="sky">
+<section class="intro wrap">
+<a class="announcement" href="release.html"><span>v0.1.0</span> Meet the floating toolbar @east</a>
+<h1>Edit the web, <em>your way.</em></h1>
+<p>Rewrite text, restyle pages, and capture your changes.<br> A visual editor for Chrome that works right in your tab.</p>
+<div class="actions"><a class="btn primary" href="install.html">@chrome Get Morphix for Chrome</a><a class="btn secondary" href="playground.html">@play Try live demo</a></div>
+<div class="tinyline">Free &amp; open source <i></i> No account needed</div>
+</section>
+<section class="stage wrap" aria-label="Interactive editing example">
+<div class="glass"><div class="browser">
+<div class="chrome"><span class="lights"><i></i><i></i><i></i></span><span class="address">@lock forma.design</span><div class="history"><button type="button" data-act="undo" title="Undo" aria-label="Undo">@undo</button><button type="button" data-act="redo" title="Redo" aria-label="Redo">@redo</button><button type="button" data-act="reset" title="Reset example" aria-label="Reset example">@refresh</button></div></div>
+<div class="edit">
+<div class="example">
+<div class="fakebar"><strong><svg viewBox="0 0 31 28" width="27" height="27" fill="currentColor"><path d="M0 26 12 2h6L6 26zm9 0L21 2h6L15 26zm9 0 9-18 3 6-6 12z"/></svg>Forma</strong><span>Studio</span><span>Projects</span><span>Contact ↗</span></div>
+<div class="art"><img src="assets/media/forma.webp" alt="Sculptural loop of ribbed blue glass" width="1100" height="1100" fetchpriority="high" draggable="false"></div>
+<div class="copyblock">
+<div class="meta"><span></span> Design studio &nbsp; / &nbsp; Vol. 01</div>
+<div class="selection"><div id="sampleText" role="textbox" aria-label="Edit the sample headline" contenteditable="plaintext-only" spellcheck="false">Form in<br>motion.</div><i></i><i></i><i></i><i></i>
+<div class="cursor" aria-hidden="true"><svg viewBox="0 0 30 32"><path d="M2 2 27 17 16 19 10 30Z" stroke="white" stroke-width="2" stroke-linejoin="round" fill="currentColor"/></svg><span>You</span></div></div>
+<span class="subtext">Independent design and art direction.</span>
+</div>
+<div class="film"><span>01 &nbsp; / &nbsp; 03</span><i></i><span>FORM STUDIES</span></div>
+</div>
+<div class="editor">
+<div class="edtitle"><img src="assets/media/morphix.png" width="24" height="24" alt=""> Morphix Studio <button type="button" data-act="dock" aria-label="Toggle floating controls" title="Toggle floating controls" aria-pressed="false">@panel</button></div>
+<div class="toolrow" role="group" aria-label="Example tools">
+<button type="button" data-tool="select" aria-label="Select and move" title="Select and move">@pointer</button>
+<button type="button" data-tool="type" aria-label="Edit text" title="Edit text" aria-pressed="true">@typing</button>
+<button type="button" data-tool="style" aria-label="Page color" title="Page color">@palette</button>
+<button type="button" data-tool="blur" aria-label="Blur art" title="Blur art">@blur</button>
+<button type="button" data-tool="layers" aria-label="Show layers" title="Show layers">@stack</button>
+</div>
+<div class="well" data-well="type">
+<strong>Typography</strong>
+<label class="dropdown"><select aria-label="Sample typeface" id="typeface"><option>DM Sans</option><option>Lora</option><option>Monospace</option></select>@chev</label>
+<div class="two"><label class="dropdown"><select id="weight" aria-label="Font weight"><option>Bold</option><option>Regular</option></select>@chev</label><div class="stepper"><button data-size="-4" aria-label="Decrease font size">−</button><output id="size">72</output><button data-size="4" aria-label="Increase font size">+</button></div></div>
+<strong>Text color</strong><div class="paint" data-paint="ink">%%ink%%</div>
+<div class="two aligns"><div><button data-align="left" aria-label="Align left">@left</button><button data-align="center" aria-label="Align center">@center</button><button data-align="right" aria-label="Align right">@right</button></div><button data-act="italic" aria-label="Toggle italics"><em>I</em></button></div>
+</div>
+<div class="well" data-well="select" hidden><strong>Move the headline</strong><p>Drag the selected text or shift it with the sliders.</p><label>Horizontal<input class="range" type="range" data-key="x" min="-5" max="37"></label><label>Vertical<input type="range" data-key="y" min="-13" max="13"></label></div>
+<div class="well" data-well="style" hidden><strong>Page color</strong><div class="paint" data-paint="paper">%%paper%%</div><label>Glass hue<input type="range" data-key="hue" min="0" max="360"></label></div>
+<div class="well" data-well="blur" hidden><strong>Blur artwork</strong><label>Blur strength<input type="range" data-key="blur" min="0" max="22"></label><p>Adjust the effect on the sculpture. Use Privacy blur in the full editor to cover your own selection.</p></div>
+<div class="well" data-well="layers" hidden><strong>Layers</strong><label><input type="checkbox" data-layer="title"> Headline</label><label><input type="checkbox" data-layer="art"> Glass sculpture</label><label><input type="checkbox" data-layer="details"> Page details</label></div>
+<a href="playground.html" class="full">Open full editor @ne</a>
+</div></div>
+</div></div>
+<p class="caption">@pointer <span>Try it here. Select the headline to edit it, or use the tools to change its style.</span></p>
+</section>
+</div>
+<section class="block wrap" id="features"><div class="lineup"><div><span class="eyebrow">The toolkit</span><h2>From first edit to<br> final <em>capture.</em></h2></div><a class="textlink" href="features.html">Explore all 47 tools @east</a></div>
+<div class="bento">
+<a class="feature f1" href="guide.html#editing-tools"><div class="drawing typodraw"><span>Design <s>later.</s></span><span class="mark">Design now.<i></i></span><span class="minibar">@typing @palette @brush @stack @undo</span></div><div><h3>Live page editing @ne</h3><p>Change type, color and layout directly on a page. Undo a single move or reset the whole edit.</p></div></a>
+<a class="feature f2" href="shapes.html"><div class="drawing shapegrid">%%shapeart%%</div><div><h3>Visual annotations @ne</h3><p>Point with 12 arrow styles, add sticky notes or search 125 shapes, including 20 shaded 3D designs.</p></div></a>
+<a class="feature f3" href="guide.html#the-lab"><div class="drawing inspect"><span class="inspectbox"><i>312 × 96</i>Aa</span><span class="token"> @eyedrop &nbsp; #425BFF</span></div><div><h3>Design inspection @ne</h3><p>Identify a font, copy colors, measure gaps and test accessibility in the Lab.</p></div></a>
+<a class="feature f4" href="guide.html#capture-and-export"><div class="drawing captures"><div class="snapshot"><img src="assets/media/forma.webp" loading="lazy" alt=""><span>Form in<br>motion.</span></div><div class="formats">@imgout PNG <span>JPG</span> WebP <span>PDF</span></div></div><div><h3>Capture and share @ne</h3><p>Frame an element, select a region or capture a full page. Export an image, print a PDF or save a reusable session.</p></div></a>
+</div></section>
+<section class="darkblock"><div class="wrap split"><div><span class="eyebrow">Privacy by design</span><h2>Your edits stay<br> <em>on your device.</em></h2><p>Morphix keeps sessions, notes and settings in your browser. There’s no account to create or analytics to opt out of.</p><a class="textlink" href="privacy.html">Read the privacy policy @east</a></div>
+<div class="principles"><a href="permissions.html">@lock <div><h3>Site-by-site access</h3><p>Start on an active tab. Grant ongoing access only to the sites you choose.</p></div>@ne</a>
+<a href="guide.html#advanced-tools">@blur <div><h3>16 privacy masks</h3><p>Hide sensitive details before you share a screenshot.</p></div>@ne</a>
+<a href="guide.html#sessions-kits-and-rules">@download <div><h3>Local backups</h3><p>Save a session before you leave, or discard the current draft.</p></div>@ne</a></div></div></section>
+<section class="wrap block split faq"><div><span class="eyebrow">Quick answers</span><h2>Questions?</h2><a class="textlink" href="support.html">Visit support @east</a></div><div>%%faq%%</div></section>
+%%closing%%
