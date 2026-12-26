@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://socialmania99.github.io/morphix-studio/sitemap.xml
