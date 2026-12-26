@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morphix — Responsive Simulator</title><link rel="stylesheet" href="sim.css"></head>
+<body>
+<header>
+  <img src="../icons/icon48.png" alt="Morphix logo" width="28" height="28"><b>Responsive Simulator</b>
+  <form id="urlForm"><input id="url" type="url" aria-label="Page address" placeholder="https://example.com" required><button class="btn p">Go</button></form>
+  <label>Zoom <select id="zoom" aria-label="Zoom"><option value="fit">Fit</option><option value="1">100%</option><option value="0.75">75%</option><option value="0.5">50%</option><option value="0.33">33%</option></select></label>
+  <button class="btn" id="rotateAll">⟳ Rotate all</button><button class="btn" id="reload">Reload</button><button class="btn" id="theme" aria-label="Toggle theme">◐</button>
+</header>
+<div class="bar"><div id="chips" class="chips" role="group" aria-label="Devices"></div>
+  <span class="cust"><input id="cw" type="number" min="200" max="3000" placeholder="W" aria-label="Custom width"> × <input id="ch" type="number" min="200" max="3000" placeholder="H" aria-label="Custom height"><button class="btn" id="addC">Add</button></span></div>
+<div id="notice" hidden><span id="noticeText"></span> <button class="btn p" id="allow">Allow this site in frames</button></div>
+<main id="stage" aria-live="polite"></main>
+<p class="foot">Frames load the live site in a normal browsing context: logins and some embeds may behave differently. Morphix only removes frame-blocking headers for the site you allow, and only for frames opened from this page.</p>
+<script src="devices.js"></script><script src="sim.js"></script></body></html>

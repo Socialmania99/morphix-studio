@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Morphix</title><link rel="stylesheet" href="devpanel.css"></head>
+<body><header><img src="../icons/icon48.png" width="24" height="24" alt="Morphix logo"><b>Morphix Studio</b><span id="host" class="mut"></span></header>
+<section class="card"><h2>Studio</h2><p class="mut">Open the on-page Morphix Studio panel on the inspected page.</p><button class="btn p" id="start">Start Studio on this page</button><p id="startMsg" role="status" class="mut"></p></section>
+<section class="card"><h2>Snippets</h2><div class="row"><select id="pick" aria-label="Snippet"></select><button class="btn" id="save">Save as new</button></div>
+<textarea id="code" rows="9" spellcheck="false" aria-label="Snippet code"></textarea><div class="row"><button class="btn p" id="run">▶ Run in inspected page</button></div><pre id="out" aria-live="polite">Output appears here.</pre>
+<p class="mut">Runs synchronously with the page’s own privileges. Return a value to see it here. Only run code you trust.</p></section>
+<script src="devpanel.js"></script></body></html>
